@@ -8,9 +8,9 @@ I'm interested in engineering systems that solve real-world problems, understand
 
 - **Fix the bottleneck first.** A system's output is constrained by its tightest limitation. Fix the constraint, find the next one, repeat.
 
-- **Capability needs direction.** Pre-training gives a language model its broad capabilities; further training shapes how those capabilities are expressed. What we choose to reward ultimately reflects what we value.
+- **Capability needs iteration.** Pre-training gives a language model its broad capabilities; further training shapes how those capabilities are expressed. What we choose to reward ultimately reflects what we value.
 
-- **Small parts, larger behaviour.** Simple components, when connected, can produce behaviour that no individual component possesses.
+- **Small nodes, larger behaviour.** Simple components, when connected, can produce behaviour that no individual component possesses.
 
 - **Think across disciplines.** Shannon connected Boolean algebra with switching circuit design, helping establish the foundations of digital circuit theory. Some of the most interesting engineering ideas emerge where disciplines intersect.
 
