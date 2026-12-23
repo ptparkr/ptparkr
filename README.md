@@ -20,7 +20,7 @@ I'm interested in engineering systems that solve real-world problems, understand
 
 **Currently exploring:** Git · Linux · C · Python
 
-**On my roadmap:** C++ → FastAPI & PostgreSQL → LLM APIs & RAG → Rust → Frontend
+**On my roadmap:** C++ → FastAPI & PostgreSQL → LLM APIs & RAG → Frontend → Rust
 
 **The goal:** Build and deploy a full-stack AI product with authentication, testing, documentation, and a meaningful user workflow. Understand every layer well enough to build the next one without a tutorial.
 
