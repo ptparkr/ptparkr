@@ -1,7 +1,5 @@
 # vedhan: truth, duality & play
 
-**A CSE (AI & DS) student**
-
 I'm interested in engineering systems that solve real-world problems, understanding the principles beneath them, and turning ideas into things that work.I enjoy exploring the space between theory and practice.
 
 ## How I think about systems
